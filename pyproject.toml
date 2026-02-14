@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybrid-rag-arxiv"
+version = "0.0.1"
+description = "Hybrid retrieval RAG over arXiv abstracts."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Avin Indrasoma" }]
+license = { text = "MIT" }
+dependencies = []
