@@ -4,10 +4,32 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hybrid-rag-arxiv"
-version = "0.0.1"
-description = "Hybrid retrieval RAG over arXiv abstracts."
+version = "0.1.0"
+description = "Production-grade hybrid retrieval RAG over arXiv abstracts with BM25 + dense embeddings + cross-encoder reranking."
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [{ name = "Avin Indrasoma" }]
 license = { text = "MIT" }
-dependencies = []
+dependencies = [
+    "arxiv>=2.1.0",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=2.7.0",
+    "numpy>=1.26.0",
+    "scikit-learn>=1.4.0",
+    "tqdm>=4.66.0",
+    "typer>=0.12.0",
+    "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "ruff>=0.4.0"]
+
+[project.scripts]
+hybrid-rag = "hybrid_rag.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["hybrid_rag*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
