@@ -1,0 +1,92 @@
+[
+  {
+    "doc_id": "2305.10601",
+    "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+    "authors": ["Shunyu Yao", "Dian Yu", "Jeffrey Zhao", "Izhak Shafran", "Thomas L. Griffiths", "Yuan Cao", "Karthik Narasimhan"],
+    "abstract": "Language models are increasingly being deployed for general problem solving across a wide range of tasks, but are still confined to token-level, left-to-right decision-making processes during inference. We introduce Tree of Thoughts (ToT), a framework that generalizes chain-of-thought prompting and enables exploration over coherent units of text that serve as intermediate steps toward problem solving. ToT allows LMs to perform deliberate decision making by considering multiple reasoning paths and self-evaluating choices.",
+    "published": "2023-05-17T00:00:00",
+    "url": "http://arxiv.org/abs/2305.10601",
+    "categories": ["cs.CL", "cs.AI"]
+  },
+  {
+    "doc_id": "2303.11366",
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "authors": ["Noah Shinn", "Federico Cassano", "Beck Labash", "Ashwin Gopinath", "Karthik Narasimhan", "Shunyu Yao"],
+    "abstract": "Large language models (LLMs) have been increasingly used as agents interacting with external environments via actions such as API calls. We propose Reflexion, a framework to reinforce language agents not by updating weights, but instead through linguistic feedback. Concretely, Reflexion agents verbally reflect on task feedback signals, then maintain their own reflective text in an episodic memory buffer to induce better decision-making in subsequent trials.",
+    "published": "2023-03-20T00:00:00",
+    "url": "http://arxiv.org/abs/2303.11366",
+    "categories": ["cs.AI", "cs.CL"]
+  },
+  {
+    "doc_id": "2210.03629",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "authors": ["Shunyu Yao", "Jeffrey Zhao", "Dian Yu", "Nan Du", "Izhak Shafran", "Karthik Narasimhan", "Yuan Cao"],
+    "abstract": "While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning and acting have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two. We call this approach ReAct.",
+    "published": "2022-10-06T00:00:00",
+    "url": "http://arxiv.org/abs/2210.03629",
+    "categories": ["cs.CL", "cs.AI", "cs.LG"]
+  },
+  {
+    "doc_id": "2308.08155",
+    "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+    "authors": ["Qingyun Wu", "Gagan Bansal", "Jieyu Zhang", "Yiran Wu", "Beibin Li", "Erkang Zhu", "Li Jiang", "Xiaoyun Zhang", "Shaokun Zhang", "Jiale Liu", "Ahmed Hassan Awadallah", "Ryen W. White", "Doug Burger", "Chi Wang"],
+    "abstract": "AutoGen is an open-source framework that allows developers to build LLM applications via multiple agents that can converse with each other to accomplish tasks. AutoGen agents are customizable, conversable, and can operate in various modes that employ combinations of LLMs, human inputs, and tools. Using AutoGen, developers can flexibly define agent interaction behaviors.",
+    "published": "2023-08-16T00:00:00",
+    "url": "http://arxiv.org/abs/2308.08155",
+    "categories": ["cs.AI", "cs.CL"]
+  },
+  {
+    "doc_id": "2304.03442",
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "authors": ["Joon Sung Park", "Joseph C. O'Brien", "Carrie J. Cai", "Meredith Ringel Morris", "Percy Liang", "Michael S. Bernstein"],
+    "abstract": "Believable proxies of human behavior can empower interactive applications ranging from immersive environments to rehearsal spaces for interpersonal communication to prototyping tools. In this paper, we introduce generative agents: computational software agents that simulate believable human behavior. Generative agents wake up, cook breakfast, and head to work; artists paint, while authors write; they form opinions, notice each other, and initiate conversations.",
+    "published": "2023-04-07T00:00:00",
+    "url": "http://arxiv.org/abs/2304.03442",
+    "categories": ["cs.HC", "cs.AI"]
+  },
+  {
+    "doc_id": "2307.16789",
+    "title": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+    "authors": ["Yujia Qin", "Shihao Liang", "Yining Ye", "Kunlun Zhu", "Lan Yan", "Yaxi Lu", "Yankai Lin", "Xin Cong", "Xiangru Tang", "Bill Qian", "Sihan Zhao", "Runchu Tian", "Ruobing Xie", "Jie Zhou", "Mark Gerstein", "Dahai Li", "Zhiyuan Liu", "Maosong Sun"],
+    "abstract": "Despite the advancements of open-source large language models (LLMs), their tool-use capabilities remain limited. We introduce ToolLLM, a general tool-use framework encompassing data construction, model training, and evaluation. We first present ToolBench, an instruction-tuning dataset for tool use which is created automatically using ChatGPT, covering 16464 real-world RESTful APIs spanning 49 categories.",
+    "published": "2023-07-31T00:00:00",
+    "url": "http://arxiv.org/abs/2307.16789",
+    "categories": ["cs.AI", "cs.CL"]
+  },
+  {
+    "doc_id": "2302.04761",
+    "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+    "authors": ["Timo Schick", "Jane Dwivedi-Yu", "Roberto Dessi", "Roberta Raileanu", "Maria Lomeli", "Luke Zettlemoyer", "Nicola Cancedda", "Thomas Scialom"],
+    "abstract": "Language models (LMs) exhibit remarkable abilities to solve new tasks from just a few examples or textual instructions. Yet paradoxically, they struggle with basic functionality such as arithmetic or factual lookup, where simpler and smaller models excel. In this paper, we show that LMs can teach themselves to use external tools via simple APIs and achieve the best of both worlds. We introduce Toolformer.",
+    "published": "2023-02-09T00:00:00",
+    "url": "http://arxiv.org/abs/2302.04761",
+    "categories": ["cs.CL"]
+  },
+  {
+    "doc_id": "2309.07864",
+    "title": "The Rise and Potential of Large Language Model Based Agents: A Survey",
+    "authors": ["Zhiheng Xi", "Wenxiang Chen", "Xin Guo", "Wei He", "Yiwen Ding", "Boyang Hong", "Ming Zhang", "Junzhe Wang", "Senjie Jin", "Enyu Zhou", "Rui Zheng", "Xiaoran Fan", "Xijie Wang", "Limao Xiong", "Yuhao Zhou", "Weiran Wang", "Changhao Jiang", "Yicheng Zou", "Xiangyang Liu", "Zhangyue Yin", "Shihan Dou", "Rongxiang Weng", "Wensen Cheng", "Qi Zhang", "Wenjuan Qin", "Yongyan Zheng", "Xipeng Qiu", "Xuanjing Huang", "Tao Gui"],
+    "abstract": "For a long time, humanity has pursued artificial intelligence equivalent to or surpassing the human level, with AI agents considered a promising vehicle for this pursuit. This survey provides a comprehensive and systematic overview of LLM-based agents, tracing the concept from its philosophical origins to its development in AI. We explore the essential components of LLM-based agents, including brain, perception, and action.",
+    "published": "2023-09-14T00:00:00",
+    "url": "http://arxiv.org/abs/2309.07864",
+    "categories": ["cs.AI", "cs.CL"]
+  },
+  {
+    "doc_id": "2306.02224",
+    "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+    "authors": ["Guanzhi Wang", "Yuqi Xie", "Yunfan Jiang", "Ajay Mandlekar", "Chaowei Xiao", "Yuke Zhu", "Linxi Fan", "Anima Anandkumar"],
+    "abstract": "We introduce Voyager, the first LLM-powered embodied lifelong learning agent in Minecraft that continuously explores the world, acquires diverse skills, and makes novel discoveries without human intervention. Voyager consists of three key components: an automatic curriculum that maximizes exploration, an ever-growing skill library of executable code for storing and retrieving complex behaviors, and a new iterative prompting mechanism.",
+    "published": "2023-06-04T00:00:00",
+    "url": "http://arxiv.org/abs/2306.02224",
+    "categories": ["cs.AI", "cs.LG"]
+  },
+  {
+    "doc_id": "2312.10997",
+    "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+    "authors": ["Yunfan Gao", "Yun Xiong", "Xinyu Gao", "Kangxiang Jia", "Jinliu Pan", "Yuxi Bi", "Yi Dai", "Jiawei Sun", "Meng Wang", "Haofen Wang"],
+    "abstract": "Large Language Models (LLMs) demonstrate significant capabilities but face challenges such as hallucination, outdated knowledge, and non-transparent, untraceable reasoning processes. Retrieval-Augmented Generation (RAG) has emerged as a promising solution by incorporating knowledge from external databases. This enhances the accuracy and credibility of generation, particularly for knowledge-intensive tasks, and allows for continuous knowledge updates.",
+    "published": "2023-12-18T00:00:00",
+    "url": "http://arxiv.org/abs/2312.10997",
+    "categories": ["cs.CL", "cs.AI"]
+  }
+]
