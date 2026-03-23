@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can LLM agents explore multiple reasoning paths before committing to an answer?",
+    "expected_doc_id": "2305.10601"
+  },
+  {
+    "question": "Reinforcement learning for LLM agents using verbal self-reflection instead of gradient updates",
+    "expected_doc_id": "2303.11366"
+  },
+  {
+    "question": "Interleaving chain-of-thought reasoning with API calls and environment actions",
+    "expected_doc_id": "2210.03629"
+  },
+  {
+    "question": "Framework for building multi-agent LLM applications where agents converse to accomplish tasks",
+    "expected_doc_id": "2308.08155"
+  },
+  {
+    "question": "Simulating believable human behavior with generative agents in an interactive sandbox",
+    "expected_doc_id": "2304.03442"
+  },
+  {
+    "question": "Training LLMs to use thousands of real-world REST APIs as tools",
+    "expected_doc_id": "2307.16789"
+  },
+  {
+    "question": "Self-supervised method for teaching language models when to call external tools",
+    "expected_doc_id": "2302.04761"
+  },
+  {
+    "question": "Open-ended lifelong learning agent that writes executable code skills in Minecraft",
+    "expected_doc_id": "2306.02224"
+  },
+  {
+    "question": "Survey of retrieval-augmented generation addressing hallucination and knowledge staleness",
+    "expected_doc_id": "2312.10997"
+  },
+  {
+    "question": "Comprehensive survey of LLM-based autonomous agents and their core components",
+    "expected_doc_id": "2309.07864"
+  }
+]
